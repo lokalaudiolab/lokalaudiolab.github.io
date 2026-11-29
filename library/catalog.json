@@ -1,7 +1,43 @@
 {
   "version": 1,
-  "updated_at": "2026-11-28T06:24:02+00:00",
+  "updated_at": "2026-11-29T06:18:49+00:00",
   "sounds": [
+    {
+      "id": "free-46217707153-1-short_glitch_cut_01",
+      "title": "Short Glitch Cut",
+      "context": "shortform",
+      "description": "Digital glitch snap for glitch cut editing",
+      "duration_seconds": 0.5,
+      "date_wib": "2026-11-29",
+      "url": "library/audio/2026-11-29/46217707153-1/short_glitch_cut_01.wav",
+      "sha256": "f2c5219fe2e20d9ae458cc301883db7a5ce4774294703c55bc5ed7b203631ded",
+      "tier": "FREE_DEMO",
+      "source_release": "sfx-46217707153-1"
+    },
+    {
+      "id": "free-46217707153-1-drama_radio_tune_01",
+      "title": "Drama Radio Tune",
+      "context": "audio_drama",
+      "description": "Stylized radio dial/noise cue for audio drama",
+      "duration_seconds": 1.4,
+      "date_wib": "2026-11-29",
+      "url": "library/audio/2026-11-29/46217707153-1/drama_radio_tune_01.wav",
+      "sha256": "86a839eb5a18f58a35638bb7ced2cf6df28989ec3018b1e63221f57d480ac697",
+      "tier": "FREE_DEMO",
+      "source_release": "sfx-46217707153-1"
+    },
+    {
+      "id": "free-46217707153-1-ad_product_reveal_01",
+      "title": "Ad Product Reveal",
+      "context": "commercial",
+      "description": "Polished product reveal sweep for ads",
+      "duration_seconds": 1.9,
+      "date_wib": "2026-11-29",
+      "url": "library/audio/2026-11-29/46217707153-1/ad_product_reveal_01.wav",
+      "sha256": "fecb269d81144e6b9263c5067ead7a78ffa2119b3a93d5cd1a54f13bdf1b6774",
+      "tier": "FREE_DEMO",
+      "source_release": "sfx-46217707153-1"
+    },
     {
       "id": "free-46099872028-1-comedy_bonk_01",
       "title": "Comedy Bonk",
