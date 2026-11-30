@@ -1,7 +1,43 @@
 {
   "version": 1,
-  "updated_at": "2026-11-29T06:18:49+00:00",
+  "updated_at": "2026-11-30T06:44:30+00:00",
   "sounds": [
+    {
+      "id": "free-46343936463-1-drama_heartbeat_01",
+      "title": "Drama Heartbeat",
+      "context": "audio_drama",
+      "description": "Stylized heartbeat pulse to signal apprehension",
+      "duration_seconds": 1.8,
+      "date_wib": "2026-11-30",
+      "url": "library/audio/2026-11-30/46343936463-1/drama_heartbeat_01.wav",
+      "sha256": "033c5007230eed2d84cc614b449add32042e3066fca37d86fb84a1e750068582",
+      "tier": "FREE_DEMO",
+      "source_release": "sfx-46343936463-1"
+    },
+    {
+      "id": "free-46343936463-1-short_transition_01",
+      "title": "Short Transition",
+      "context": "shortform",
+      "description": "Quick text reveal and shot transition cue",
+      "duration_seconds": 0.7,
+      "date_wib": "2026-11-30",
+      "url": "library/audio/2026-11-30/46343936463-1/short_transition_01.wav",
+      "sha256": "2bd045617b733c297cacd208dff305f998f29681891587ad7ea4ef6168ccf3ba",
+      "tier": "FREE_DEMO",
+      "source_release": "sfx-46343936463-1"
+    },
+    {
+      "id": "free-46343936463-1-cinematic_hit_01",
+      "title": "Cinematic Hit",
+      "context": "cinematic",
+      "description": "Low-end cinematic strike for cuts and trailer accents",
+      "duration_seconds": 1.2,
+      "date_wib": "2026-11-30",
+      "url": "library/audio/2026-11-30/46343936463-1/cinematic_hit_01.wav",
+      "sha256": "ff3d01c39eb6a1473607b96e55d55dc8863ba36ab505e979352fb1ac953b9a17",
+      "tier": "FREE_DEMO",
+      "source_release": "sfx-46343936463-1"
+    },
     {
       "id": "free-46217707153-1-short_glitch_cut_01",
       "title": "Short Glitch Cut",
