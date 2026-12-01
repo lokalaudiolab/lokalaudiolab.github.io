@@ -1,7 +1,43 @@
 {
   "version": 1,
-  "updated_at": "2026-11-30T06:44:30+00:00",
+  "updated_at": "2026-12-01T07:43:14+00:00",
   "sounds": [
+    {
+      "id": "free-46571820374-1-ad_soft_chime_01",
+      "title": "Ad Soft Chime",
+      "context": "commercial",
+      "description": "Clean success chime for branded UX",
+      "duration_seconds": 0.9,
+      "date_wib": "2026-12-01",
+      "url": "library/audio/2026-12-01/46571820374-1/ad_soft_chime_01.wav",
+      "sha256": "15579d764a3d3080a538304f15c4574ac14a04308c197921f70f5322b60531eb",
+      "tier": "FREE_DEMO",
+      "source_release": "sfx-46571820374-1"
+    },
+    {
+      "id": "free-46571820374-1-short_tension_tick_01",
+      "title": "Short Tension Tick",
+      "context": "shortform",
+      "description": "Dry tick to pace short-form tension or countdown",
+      "duration_seconds": 0.5,
+      "date_wib": "2026-12-01",
+      "url": "library/audio/2026-12-01/46571820374-1/short_tension_tick_01.wav",
+      "sha256": "f15c0393af6290412847ce01d6142542809ac35a1db42dc4bbebeb1e07db8fa4",
+      "tier": "FREE_DEMO",
+      "source_release": "sfx-46571820374-1"
+    },
+    {
+      "id": "free-46571820374-1-horror_stinger_01",
+      "title": "Horror Stinger",
+      "context": "cinematic",
+      "description": "Dissonant synthetic jolt for genre fiction",
+      "duration_seconds": 1.35,
+      "date_wib": "2026-12-01",
+      "url": "library/audio/2026-12-01/46571820374-1/horror_stinger_01.wav",
+      "sha256": "b0f103335e8aac2bee54a2b7428ab6274ef2d80ca22fd5414b8a6d6c6ed9305c",
+      "tier": "FREE_DEMO",
+      "source_release": "sfx-46571820374-1"
+    },
     {
       "id": "free-46343936463-1-drama_heartbeat_01",
       "title": "Drama Heartbeat",
