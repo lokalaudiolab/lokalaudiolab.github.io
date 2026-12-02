@@ -1,7 +1,43 @@
 {
   "version": 1,
-  "updated_at": "2026-12-01T07:43:14+00:00",
+  "updated_at": "2026-12-02T07:41:50+00:00",
   "sounds": [
+    {
+      "id": "free-46808270138-1-short_transition_01",
+      "title": "Short Transition",
+      "context": "shortform",
+      "description": "Quick text reveal and shot transition cue",
+      "duration_seconds": 0.7,
+      "date_wib": "2026-12-02",
+      "url": "library/audio/2026-12-02/46808270138-1/short_transition_01.wav",
+      "sha256": "9664bbd3b83c58ba982e44848075e710332e79a179f02dee2b600345a5f16f71",
+      "tier": "FREE_DEMO",
+      "source_release": "sfx-46808270138-1"
+    },
+    {
+      "id": "free-46808270138-1-game_reward_01",
+      "title": "Game Reward",
+      "context": "gaming",
+      "description": "Arcade-style reward confirmation, layered tones",
+      "duration_seconds": 1.1,
+      "date_wib": "2026-12-02",
+      "url": "library/audio/2026-12-02/46808270138-1/game_reward_01.wav",
+      "sha256": "d697915981c12fc893467a23bb8792a2fe84cfc64978287965441ad818d2e459",
+      "tier": "FREE_DEMO",
+      "source_release": "sfx-46808270138-1"
+    },
+    {
+      "id": "free-46808270138-1-drama_heartbeat_01",
+      "title": "Drama Heartbeat",
+      "context": "audio_drama",
+      "description": "Stylized heartbeat pulse to signal apprehension",
+      "duration_seconds": 1.8,
+      "date_wib": "2026-12-02",
+      "url": "library/audio/2026-12-02/46808270138-1/drama_heartbeat_01.wav",
+      "sha256": "b39812eaab6e6ed3404d0a7e115519c8d13ba7d0a90f4ef98da90ee72597f848",
+      "tier": "FREE_DEMO",
+      "source_release": "sfx-46808270138-1"
+    },
     {
       "id": "free-46571820374-1-ad_soft_chime_01",
       "title": "Ad Soft Chime",
