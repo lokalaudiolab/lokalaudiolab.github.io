@@ -1,7 +1,43 @@
 {
   "version": 1,
-  "updated_at": "2026-12-02T07:41:50+00:00",
+  "updated_at": "2026-12-03T07:45:49+00:00",
   "sounds": [
+    {
+      "id": "free-47035766702-1-horror_stinger_01",
+      "title": "Horror Stinger",
+      "context": "cinematic",
+      "description": "Dissonant synthetic jolt for genre fiction",
+      "duration_seconds": 1.35,
+      "date_wib": "2026-12-03",
+      "url": "library/audio/2026-12-03/47035766702-1/horror_stinger_01.wav",
+      "sha256": "60d5f67ea79cc983ede68f2617b1c5930991c03ae7523ee1f95b0f2d31bce5cd",
+      "tier": "FREE_DEMO",
+      "source_release": "sfx-47035766702-1"
+    },
+    {
+      "id": "free-47035766702-1-short_tension_tick_01",
+      "title": "Short Tension Tick",
+      "context": "shortform",
+      "description": "Dry tick to pace short-form tension or countdown",
+      "duration_seconds": 0.5,
+      "date_wib": "2026-12-03",
+      "url": "library/audio/2026-12-03/47035766702-1/short_tension_tick_01.wav",
+      "sha256": "9d3f9d0df95c7b796ea5abb196d53bba9aef52e332a6f57d25e01dfaae290722",
+      "tier": "FREE_DEMO",
+      "source_release": "sfx-47035766702-1"
+    },
+    {
+      "id": "free-47035766702-1-comedy_fail_01",
+      "title": "Comedy Fail",
+      "context": "comedy",
+      "description": "Descending synth joke/fail response",
+      "duration_seconds": 1.15,
+      "date_wib": "2026-12-03",
+      "url": "library/audio/2026-12-03/47035766702-1/comedy_fail_01.wav",
+      "sha256": "d5eb38cb02ef95b7e135d6abc5dbba2d4aabfca64cb66c5ceda2a15176611496",
+      "tier": "FREE_DEMO",
+      "source_release": "sfx-47035766702-1"
+    },
     {
       "id": "free-46808270138-1-short_transition_01",
       "title": "Short Transition",
