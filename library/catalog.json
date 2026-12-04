@@ -1,7 +1,43 @@
 {
   "version": 1,
-  "updated_at": "2026-12-03T07:45:49+00:00",
+  "updated_at": "2026-12-04T06:27:35+00:00",
   "sounds": [
+    {
+      "id": "free-47260724946-1-game_reward_01",
+      "title": "Game Reward",
+      "context": "gaming",
+      "description": "Arcade-style reward confirmation, layered tones",
+      "duration_seconds": 1.1,
+      "date_wib": "2026-12-04",
+      "url": "library/audio/2026-12-04/47260724946-1/game_reward_01.wav",
+      "sha256": "31afd381923ad8bff659e571601372abb4dec29ad6c1357cc3c7261d5576d7c0",
+      "tier": "FREE_DEMO",
+      "source_release": "sfx-47260724946-1"
+    },
+    {
+      "id": "free-47260724946-1-cinematic_hit_01",
+      "title": "Cinematic Hit",
+      "context": "cinematic",
+      "description": "Low-end cinematic strike for cuts and trailer accents",
+      "duration_seconds": 1.2,
+      "date_wib": "2026-12-04",
+      "url": "library/audio/2026-12-04/47260724946-1/cinematic_hit_01.wav",
+      "sha256": "c2a5a2cf7e68dc7d80300b88fa4f6f66310e7b141e0d70f7d5882bd7c57af31d",
+      "tier": "FREE_DEMO",
+      "source_release": "sfx-47260724946-1"
+    },
+    {
+      "id": "free-47260724946-1-short_transition_01",
+      "title": "Short Transition",
+      "context": "shortform",
+      "description": "Quick text reveal and shot transition cue",
+      "duration_seconds": 0.7,
+      "date_wib": "2026-12-04",
+      "url": "library/audio/2026-12-04/47260724946-1/short_transition_01.wav",
+      "sha256": "020ec3e1c31a1e96ee6f9645a91291d1856f1d62b991887b8efcc2980519f5a8",
+      "tier": "FREE_DEMO",
+      "source_release": "sfx-47260724946-1"
+    },
     {
       "id": "free-47035766702-1-horror_stinger_01",
       "title": "Horror Stinger",
