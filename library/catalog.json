@@ -1,7 +1,43 @@
 {
   "version": 1,
-  "updated_at": "2026-12-05T14:36:23+00:00",
+  "updated_at": "2026-12-06T14:35:52+00:00",
   "sounds": [
+    {
+      "id": "free-47636655999-1-game_reward_01",
+      "title": "Game Reward",
+      "context": "gaming",
+      "description": "Arcade-style reward confirmation, layered tones",
+      "duration_seconds": 1.1,
+      "date_wib": "2026-12-06",
+      "url": "library/audio/2026-12-06/47636655999-1/game_reward_01.wav",
+      "sha256": "ef65da4a89b3b8c8cd60e88957ef7d1a28b7bef55dd473b8b93facabb164eeff",
+      "tier": "FREE_DEMO",
+      "source_release": "sfx-47636655999-1"
+    },
+    {
+      "id": "free-47636655999-1-short_transition_01",
+      "title": "Short Transition",
+      "context": "shortform",
+      "description": "Quick text reveal and shot transition cue",
+      "duration_seconds": 0.7,
+      "date_wib": "2026-12-06",
+      "url": "library/audio/2026-12-06/47636655999-1/short_transition_01.wav",
+      "sha256": "cfe95dd2d6fb14380699a1428f245218cfa1f2318346de47f236006248117a73",
+      "tier": "FREE_DEMO",
+      "source_release": "sfx-47636655999-1"
+    },
+    {
+      "id": "free-47636655999-1-drama_mystery_drone_01",
+      "title": "Drama Mystery Drone",
+      "context": "audio_drama",
+      "description": "Low atmospheric suspense texture, synthetic not location Foley",
+      "duration_seconds": 2.5,
+      "date_wib": "2026-12-06",
+      "url": "library/audio/2026-12-06/47636655999-1/drama_mystery_drone_01.wav",
+      "sha256": "5d844b80179a9d3ead5268ffb31f39e4442dff3857c920b98cb85956fd1febd4",
+      "tier": "FREE_DEMO",
+      "source_release": "sfx-47636655999-1"
+    },
     {
       "id": "free-47509316948-1-ad_soft_chime_01",
       "title": "Ad Soft Chime",
