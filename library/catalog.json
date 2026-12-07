@@ -1,7 +1,43 @@
 {
   "version": 1,
-  "updated_at": "2026-12-06T14:35:52+00:00",
+  "updated_at": "2026-12-07T17:23:22+00:00",
   "sounds": [
+    {
+      "id": "free-47807967546-1-short_glitch_cut_01",
+      "title": "Short Glitch Cut",
+      "context": "shortform",
+      "description": "Digital glitch snap for glitch cut editing",
+      "duration_seconds": 0.5,
+      "date_wib": "2026-12-07",
+      "url": "library/audio/2026-12-07/47807967546-1/short_glitch_cut_01.wav",
+      "sha256": "a5578a74a299a1bd329aa3e0eaed0d1e4dfb616efca04ec72764d010192daba1",
+      "tier": "FREE_DEMO",
+      "source_release": "sfx-47807967546-1"
+    },
+    {
+      "id": "free-47807967546-1-horror_stinger_01",
+      "title": "Horror Stinger",
+      "context": "cinematic",
+      "description": "Dissonant synthetic jolt for genre fiction",
+      "duration_seconds": 1.35,
+      "date_wib": "2026-12-07",
+      "url": "library/audio/2026-12-07/47807967546-1/horror_stinger_01.wav",
+      "sha256": "a90c154a1d79bd5747d932ce5c30ad495a13b9e230859b1815a815051c77298d",
+      "tier": "FREE_DEMO",
+      "source_release": "sfx-47807967546-1"
+    },
+    {
+      "id": "free-47807967546-1-ad_soft_chime_01",
+      "title": "Ad Soft Chime",
+      "context": "commercial",
+      "description": "Clean success chime for branded UX",
+      "duration_seconds": 0.9,
+      "date_wib": "2026-12-07",
+      "url": "library/audio/2026-12-07/47807967546-1/ad_soft_chime_01.wav",
+      "sha256": "35313d027bb76227a1fc21059a72a4420cc665ae6a7369433c39b945ca880cea",
+      "tier": "FREE_DEMO",
+      "source_release": "sfx-47807967546-1"
+    },
     {
       "id": "free-47636655999-1-game_reward_01",
       "title": "Game Reward",
