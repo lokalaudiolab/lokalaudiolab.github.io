@@ -1,7 +1,43 @@
 {
   "version": 1,
-  "updated_at": "2026-12-07T17:23:22+00:00",
+  "updated_at": "2026-12-08T16:59:08+00:00",
   "sounds": [
+    {
+      "id": "free-48065206145-1-drama_heartbeat_01",
+      "title": "Drama Heartbeat",
+      "context": "audio_drama",
+      "description": "Stylized heartbeat pulse to signal apprehension",
+      "duration_seconds": 1.8,
+      "date_wib": "2026-12-08",
+      "url": "library/audio/2026-12-08/48065206145-1/drama_heartbeat_01.wav",
+      "sha256": "4e2c5db58efc5db76c1ea287ee9e7aa72c31d818c6a3982c67c50c9f9ab35f95",
+      "tier": "FREE_DEMO",
+      "source_release": "sfx-48065206145-1"
+    },
+    {
+      "id": "free-48065206145-1-short_transition_01",
+      "title": "Short Transition",
+      "context": "shortform",
+      "description": "Quick text reveal and shot transition cue",
+      "duration_seconds": 0.7,
+      "date_wib": "2026-12-08",
+      "url": "library/audio/2026-12-08/48065206145-1/short_transition_01.wav",
+      "sha256": "e8a908a4bf71e6a7b527b81f0e1f7a14f51cbe3b962043a92472a20462cd8832",
+      "tier": "FREE_DEMO",
+      "source_release": "sfx-48065206145-1"
+    },
+    {
+      "id": "free-48065206145-1-game_reward_01",
+      "title": "Game Reward",
+      "context": "gaming",
+      "description": "Arcade-style reward confirmation, layered tones",
+      "duration_seconds": 1.1,
+      "date_wib": "2026-12-08",
+      "url": "library/audio/2026-12-08/48065206145-1/game_reward_01.wav",
+      "sha256": "8d30c16df02d075df80f2f0a61853e8d76a2b25f939350ddf1f6c4e4a20fcf4e",
+      "tier": "FREE_DEMO",
+      "source_release": "sfx-48065206145-1"
+    },
     {
       "id": "free-47807967546-1-short_glitch_cut_01",
       "title": "Short Glitch Cut",
