@@ -1,7 +1,43 @@
 {
   "version": 1,
-  "updated_at": "2026-12-08T16:59:08+00:00",
+  "updated_at": "2026-12-09T19:13:47+00:00",
   "sounds": [
+    {
+      "id": "free-48325060953-1-ad_soft_chime_01",
+      "title": "Ad Soft Chime",
+      "context": "commercial",
+      "description": "Clean success chime for branded UX",
+      "duration_seconds": 0.9,
+      "date_wib": "2026-12-09",
+      "url": "library/audio/2026-12-09/48325060953-1/ad_soft_chime_01.wav",
+      "sha256": "a16b4d9e0967a10df834026fd78f57ba0b9de5bf34027339f14e9ea6ea0dc007",
+      "tier": "FREE_DEMO",
+      "source_release": "sfx-48325060953-1"
+    },
+    {
+      "id": "free-48325060953-1-comedy_fail_01",
+      "title": "Comedy Fail",
+      "context": "comedy",
+      "description": "Descending synth joke/fail response",
+      "duration_seconds": 1.15,
+      "date_wib": "2026-12-09",
+      "url": "library/audio/2026-12-09/48325060953-1/comedy_fail_01.wav",
+      "sha256": "3a58986e705cf80278a195260dd898bab6d30731e69d92ce6859b712ee0d3c39",
+      "tier": "FREE_DEMO",
+      "source_release": "sfx-48325060953-1"
+    },
+    {
+      "id": "free-48325060953-1-horror_stinger_01",
+      "title": "Horror Stinger",
+      "context": "cinematic",
+      "description": "Dissonant synthetic jolt for genre fiction",
+      "duration_seconds": 1.35,
+      "date_wib": "2026-12-09",
+      "url": "library/audio/2026-12-09/48325060953-1/horror_stinger_01.wav",
+      "sha256": "74e1168df980fae447a6cc13b5439575f1a95f57dac251e31c093dc7e55dc290",
+      "tier": "FREE_DEMO",
+      "source_release": "sfx-48325060953-1"
+    },
     {
       "id": "free-48065206145-1-drama_heartbeat_01",
       "title": "Drama Heartbeat",
