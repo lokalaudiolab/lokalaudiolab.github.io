@@ -1,7 +1,43 @@
 {
   "version": 1,
-  "updated_at": "2026-12-09T19:13:47+00:00",
+  "updated_at": "2026-12-10T21:09:00+00:00",
   "sounds": [
+    {
+      "id": "free-48595270825-1-drama_mystery_drone_01",
+      "title": "Drama Mystery Drone",
+      "context": "audio_drama",
+      "description": "Low atmospheric suspense texture, synthetic not location Foley",
+      "duration_seconds": 2.5,
+      "date_wib": "2026-12-10",
+      "url": "library/audio/2026-12-10/48595270825-1/drama_mystery_drone_01.wav",
+      "sha256": "4562c14943f5704a5bea819067a9a81a935a332dbab9f46754eb203efd37f17f",
+      "tier": "FREE_DEMO",
+      "source_release": "sfx-48595270825-1"
+    },
+    {
+      "id": "free-48595270825-1-ad_shimmer_01",
+      "title": "Ad Shimmer",
+      "context": "commercial",
+      "description": "Sparkly brand logo sparkle accent",
+      "duration_seconds": 1.4,
+      "date_wib": "2026-12-10",
+      "url": "library/audio/2026-12-10/48595270825-1/ad_shimmer_01.wav",
+      "sha256": "4a243be22fcfe4b7be049d23b5b454ad88cffbf6d0c43e0015f519944f078cda",
+      "tier": "FREE_DEMO",
+      "source_release": "sfx-48595270825-1"
+    },
+    {
+      "id": "free-48595270825-1-game_reward_01",
+      "title": "Game Reward",
+      "context": "gaming",
+      "description": "Arcade-style reward confirmation, layered tones",
+      "duration_seconds": 1.1,
+      "date_wib": "2026-12-10",
+      "url": "library/audio/2026-12-10/48595270825-1/game_reward_01.wav",
+      "sha256": "bdc73455e5164ddefcaa0d509867025eee398eb5d434ba34048a62c902761517",
+      "tier": "FREE_DEMO",
+      "source_release": "sfx-48595270825-1"
+    },
     {
       "id": "free-48325060953-1-ad_soft_chime_01",
       "title": "Ad Soft Chime",
