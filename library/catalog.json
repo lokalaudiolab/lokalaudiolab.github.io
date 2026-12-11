@@ -1,7 +1,43 @@
 {
   "version": 1,
-  "updated_at": "2026-12-10T21:09:00+00:00",
+  "updated_at": "2026-12-11T22:13:45+00:00",
   "sounds": [
+    {
+      "id": "free-48841170407-1-comedy_fail_01",
+      "title": "Comedy Fail",
+      "context": "comedy",
+      "description": "Descending synth joke/fail response",
+      "duration_seconds": 1.15,
+      "date_wib": "2026-12-12",
+      "url": "library/audio/2026-12-12/48841170407-1/comedy_fail_01.wav",
+      "sha256": "f9cd9c9fde4c5eda5bc3cd25ec0338b52f962a57378437089e967c24a03fc126",
+      "tier": "FREE_DEMO",
+      "source_release": "sfx-48841170407-1"
+    },
+    {
+      "id": "free-48841170407-1-drama_heartbeat_01",
+      "title": "Drama Heartbeat",
+      "context": "audio_drama",
+      "description": "Stylized heartbeat pulse to signal apprehension",
+      "duration_seconds": 1.8,
+      "date_wib": "2026-12-12",
+      "url": "library/audio/2026-12-12/48841170407-1/drama_heartbeat_01.wav",
+      "sha256": "5489b4158902417077a71b5671b8660253127dd6733443533bbac0bb094527c1",
+      "tier": "FREE_DEMO",
+      "source_release": "sfx-48841170407-1"
+    },
+    {
+      "id": "free-48841170407-1-horror_stinger_01",
+      "title": "Horror Stinger",
+      "context": "cinematic",
+      "description": "Dissonant synthetic jolt for genre fiction",
+      "duration_seconds": 1.35,
+      "date_wib": "2026-12-12",
+      "url": "library/audio/2026-12-12/48841170407-1/horror_stinger_01.wav",
+      "sha256": "1b3643d35a85e1fb61fd48323c23dd866163bf887396f590303470bc259f3238",
+      "tier": "FREE_DEMO",
+      "source_release": "sfx-48841170407-1"
+    },
     {
       "id": "free-48595270825-1-drama_mystery_drone_01",
       "title": "Drama Mystery Drone",
