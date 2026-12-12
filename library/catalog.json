@@ -1,7 +1,43 @@
 {
   "version": 1,
-  "updated_at": "2026-12-11T22:13:45+00:00",
+  "updated_at": "2026-12-12T20:55:56+00:00",
   "sounds": [
+    {
+      "id": "free-48999381962-1-ad_shimmer_01",
+      "title": "Ad Shimmer",
+      "context": "commercial",
+      "description": "Sparkly brand logo sparkle accent",
+      "duration_seconds": 1.4,
+      "date_wib": "2026-12-12",
+      "url": "library/audio/2026-12-12/48999381962-1/ad_shimmer_01.wav",
+      "sha256": "e33547129b3182aece902c068fc172c7226b4eb70804c9ed958df9d523dc4bde",
+      "tier": "FREE_DEMO",
+      "source_release": "sfx-48999381962-1"
+    },
+    {
+      "id": "free-48999381962-1-game_reward_01",
+      "title": "Game Reward",
+      "context": "gaming",
+      "description": "Arcade-style reward confirmation, layered tones",
+      "duration_seconds": 1.1,
+      "date_wib": "2026-12-12",
+      "url": "library/audio/2026-12-12/48999381962-1/game_reward_01.wav",
+      "sha256": "f84d019e28ec6358d1c2c7c19b6aab2555880dfc06721ed2a624d0586cde930c",
+      "tier": "FREE_DEMO",
+      "source_release": "sfx-48999381962-1"
+    },
+    {
+      "id": "free-48999381962-1-cinematic_hit_01",
+      "title": "Cinematic Hit",
+      "context": "cinematic",
+      "description": "Low-end cinematic strike for cuts and trailer accents",
+      "duration_seconds": 1.2,
+      "date_wib": "2026-12-12",
+      "url": "library/audio/2026-12-12/48999381962-1/cinematic_hit_01.wav",
+      "sha256": "426fb870d725556e6245e57edb5f0faa93d08f304df1583ead7ae0c2056a793e",
+      "tier": "FREE_DEMO",
+      "source_release": "sfx-48999381962-1"
+    },
     {
       "id": "free-48841170407-1-comedy_fail_01",
       "title": "Comedy Fail",
