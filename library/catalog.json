@@ -1,7 +1,43 @@
 {
   "version": 1,
-  "updated_at": "2026-12-12T20:55:56+00:00",
+  "updated_at": "2026-12-13T20:10:24+00:00",
   "sounds": [
+    {
+      "id": "free-49129758291-1-ad_product_reveal_01",
+      "title": "Ad Product Reveal",
+      "context": "commercial",
+      "description": "Polished product reveal sweep for ads",
+      "duration_seconds": 1.9,
+      "date_wib": "2026-12-13",
+      "url": "library/audio/2026-12-13/49129758291-1/ad_product_reveal_01.wav",
+      "sha256": "1782fb5066dafef2e84b7c63da5634510bc4975f8984949ae03874896ffebbdb",
+      "tier": "FREE_DEMO",
+      "source_release": "sfx-49129758291-1"
+    },
+    {
+      "id": "free-49129758291-1-short_tension_tick_01",
+      "title": "Short Tension Tick",
+      "context": "shortform",
+      "description": "Dry tick to pace short-form tension or countdown",
+      "duration_seconds": 0.5,
+      "date_wib": "2026-12-13",
+      "url": "library/audio/2026-12-13/49129758291-1/short_tension_tick_01.wav",
+      "sha256": "eec005aaf99be0e496e49987b38bdac97b7396b3863fd6d669d6b330c9bbac88",
+      "tier": "FREE_DEMO",
+      "source_release": "sfx-49129758291-1"
+    },
+    {
+      "id": "free-49129758291-1-horror_stinger_01",
+      "title": "Horror Stinger",
+      "context": "cinematic",
+      "description": "Dissonant synthetic jolt for genre fiction",
+      "duration_seconds": 1.35,
+      "date_wib": "2026-12-13",
+      "url": "library/audio/2026-12-13/49129758291-1/horror_stinger_01.wav",
+      "sha256": "5f6e329f089ae2965973ac5cda35239cb685625f2fba2c9b57bbe18f10ee0843",
+      "tier": "FREE_DEMO",
+      "source_release": "sfx-49129758291-1"
+    },
     {
       "id": "free-48999381962-1-ad_shimmer_01",
       "title": "Ad Shimmer",
