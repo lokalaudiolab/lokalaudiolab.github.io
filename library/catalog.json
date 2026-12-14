@@ -1,7 +1,43 @@
 {
   "version": 1,
-  "updated_at": "2026-12-13T20:10:24+00:00",
+  "updated_at": "2026-12-14T23:04:53+00:00",
   "sounds": [
+    {
+      "id": "free-49343007270-1-ad_shimmer_01",
+      "title": "Ad Shimmer",
+      "context": "commercial",
+      "description": "Sparkly brand logo sparkle accent",
+      "duration_seconds": 1.4,
+      "date_wib": "2026-12-15",
+      "url": "library/audio/2026-12-15/49343007270-1/ad_shimmer_01.wav",
+      "sha256": "fa3ee96607708a758e221a4474731a49456288c5f32b2168dae02d19a113d3da",
+      "tier": "FREE_DEMO",
+      "source_release": "sfx-49343007270-1"
+    },
+    {
+      "id": "free-49343007270-1-game_reward_01",
+      "title": "Game Reward",
+      "context": "gaming",
+      "description": "Arcade-style reward confirmation, layered tones",
+      "duration_seconds": 1.1,
+      "date_wib": "2026-12-15",
+      "url": "library/audio/2026-12-15/49343007270-1/game_reward_01.wav",
+      "sha256": "1eea2fe2c6b2131ace72141e2b7709a3958a955ef8fc8d9fb43b61210a9eb3f8",
+      "tier": "FREE_DEMO",
+      "source_release": "sfx-49343007270-1"
+    },
+    {
+      "id": "free-49343007270-1-drama_mystery_drone_01",
+      "title": "Drama Mystery Drone",
+      "context": "audio_drama",
+      "description": "Low atmospheric suspense texture, synthetic not location Foley",
+      "duration_seconds": 2.5,
+      "date_wib": "2026-12-15",
+      "url": "library/audio/2026-12-15/49343007270-1/drama_mystery_drone_01.wav",
+      "sha256": "6fa144af405093994c67379a764119751a177cf2f3497929b31a885c08a8366d",
+      "tier": "FREE_DEMO",
+      "source_release": "sfx-49343007270-1"
+    },
     {
       "id": "free-49129758291-1-ad_product_reveal_01",
       "title": "Ad Product Reveal",
