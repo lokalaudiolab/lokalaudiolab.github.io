@@ -1,7 +1,43 @@
 {
   "version": 1,
-  "updated_at": "2026-12-14T23:04:53+00:00",
+  "updated_at": "2026-12-16T01:26:12+00:00",
   "sounds": [
+    {
+      "id": "free-49651417534-1-short_glitch_cut_01",
+      "title": "Short Glitch Cut",
+      "context": "shortform",
+      "description": "Digital glitch snap for glitch cut editing",
+      "duration_seconds": 0.5,
+      "date_wib": "2026-12-16",
+      "url": "library/audio/2026-12-16/49651417534-1/short_glitch_cut_01.wav",
+      "sha256": "51f53ac29bd0cabada2a95a42be9c0e82908a339fa1b2b4b8a653e2a7d859842",
+      "tier": "FREE_DEMO",
+      "source_release": "sfx-49651417534-1"
+    },
+    {
+      "id": "free-49651417534-1-drama_heartbeat_01",
+      "title": "Drama Heartbeat",
+      "context": "audio_drama",
+      "description": "Stylized heartbeat pulse to signal apprehension",
+      "duration_seconds": 1.8,
+      "date_wib": "2026-12-16",
+      "url": "library/audio/2026-12-16/49651417534-1/drama_heartbeat_01.wav",
+      "sha256": "11de753824bcd2c759b40ff99a4a93a67f6146076b6648319e203f61867a4564",
+      "tier": "FREE_DEMO",
+      "source_release": "sfx-49651417534-1"
+    },
+    {
+      "id": "free-49651417534-1-ad_soft_chime_01",
+      "title": "Ad Soft Chime",
+      "context": "commercial",
+      "description": "Clean success chime for branded UX",
+      "duration_seconds": 0.9,
+      "date_wib": "2026-12-16",
+      "url": "library/audio/2026-12-16/49651417534-1/ad_soft_chime_01.wav",
+      "sha256": "7c301e481f7e3cf10b274d59c00403557f3ece5c1cef14fe8ae43d8ca5baa7cb",
+      "tier": "FREE_DEMO",
+      "source_release": "sfx-49651417534-1"
+    },
     {
       "id": "free-49343007270-1-ad_shimmer_01",
       "title": "Ad Shimmer",
