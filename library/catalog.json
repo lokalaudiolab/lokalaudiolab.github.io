@@ -1,7 +1,43 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T01:26:12+00:00",
+  "updated_at": "2026-12-16T16:12:12+00:00",
   "sounds": [
+    {
+      "id": "free-49806167073-1-game_reward_01",
+      "title": "Game Reward",
+      "context": "gaming",
+      "description": "Arcade-style reward confirmation, layered tones",
+      "duration_seconds": 1.1,
+      "date_wib": "2026-12-16",
+      "url": "library/audio/2026-12-16/49806167073-1/game_reward_01.wav",
+      "sha256": "ce437501312faa72612022cae792611cd9c97fe0b36aac0997b5f70a550f1dc7",
+      "tier": "FREE_DEMO",
+      "source_release": "sfx-49806167073-1"
+    },
+    {
+      "id": "free-49806167073-1-cinematic_hit_01",
+      "title": "Cinematic Hit",
+      "context": "cinematic",
+      "description": "Low-end cinematic strike for cuts and trailer accents",
+      "duration_seconds": 1.2,
+      "date_wib": "2026-12-16",
+      "url": "library/audio/2026-12-16/49806167073-1/cinematic_hit_01.wav",
+      "sha256": "a14259f0a0d6af227a21dfa8fe259bdfe5554da87b68d5eddc857ad7ee270796",
+      "tier": "FREE_DEMO",
+      "source_release": "sfx-49806167073-1"
+    },
+    {
+      "id": "free-49806167073-1-ad_shimmer_01",
+      "title": "Ad Shimmer",
+      "context": "commercial",
+      "description": "Sparkly brand logo sparkle accent",
+      "duration_seconds": 1.4,
+      "date_wib": "2026-12-16",
+      "url": "library/audio/2026-12-16/49806167073-1/ad_shimmer_01.wav",
+      "sha256": "dd3e63916a714d9ce6c78c54ccfb83b440e46bbcc7fcf0c3101fe471546d3e03",
+      "tier": "FREE_DEMO",
+      "source_release": "sfx-49806167073-1"
+    },
     {
       "id": "free-49651417534-1-short_glitch_cut_01",
       "title": "Short Glitch Cut",
