@@ -1,7 +1,43 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T16:12:12+00:00",
+  "updated_at": "2026-12-17T11:50:06+00:00",
   "sounds": [
+    {
+      "id": "free-50008049408-1-comedy_fail_01",
+      "title": "Comedy Fail",
+      "context": "comedy",
+      "description": "Descending synth joke/fail response",
+      "duration_seconds": 1.15,
+      "date_wib": "2026-12-17",
+      "url": "library/audio/2026-12-17/50008049408-1/comedy_fail_01.wav",
+      "sha256": "c03596879f7304fecfa93e09ecbcec298d0f058e769acdc1ab88133d7957b298",
+      "tier": "FREE_DEMO",
+      "source_release": "sfx-50008049408-1"
+    },
+    {
+      "id": "free-50008049408-1-ad_soft_chime_01",
+      "title": "Ad Soft Chime",
+      "context": "commercial",
+      "description": "Clean success chime for branded UX",
+      "duration_seconds": 0.9,
+      "date_wib": "2026-12-17",
+      "url": "library/audio/2026-12-17/50008049408-1/ad_soft_chime_01.wav",
+      "sha256": "61436452a7865e1f5dcc638d532676df201c6c99e038530ca644f37f2a51975e",
+      "tier": "FREE_DEMO",
+      "source_release": "sfx-50008049408-1"
+    },
+    {
+      "id": "free-50008049408-1-short_tension_tick_01",
+      "title": "Short Tension Tick",
+      "context": "shortform",
+      "description": "Dry tick to pace short-form tension or countdown",
+      "duration_seconds": 0.5,
+      "date_wib": "2026-12-17",
+      "url": "library/audio/2026-12-17/50008049408-1/short_tension_tick_01.wav",
+      "sha256": "b4f14f2b1433f6962120d951551060cd4e5c4cc43ce79dd596a3451001f6e9ef",
+      "tier": "FREE_DEMO",
+      "source_release": "sfx-50008049408-1"
+    },
     {
       "id": "free-49806167073-1-game_reward_01",
       "title": "Game Reward",
