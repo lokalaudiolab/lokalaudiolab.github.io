@@ -1,7 +1,43 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T11:50:06+00:00",
+  "updated_at": "2026-12-18T11:30:46+00:00",
   "sounds": [
+    {
+      "id": "free-50252104605-1-drama_mystery_drone_01",
+      "title": "Drama Mystery Drone",
+      "context": "audio_drama",
+      "description": "Low atmospheric suspense texture, synthetic not location Foley",
+      "duration_seconds": 2.5,
+      "date_wib": "2026-12-18",
+      "url": "library/audio/2026-12-18/50252104605-1/drama_mystery_drone_01.wav",
+      "sha256": "57832012b197d26bdbdc2ac2e9cc5bf0bb633a3fe8ecf7355b0df56ddf51f61a",
+      "tier": "FREE_DEMO",
+      "source_release": "sfx-50252104605-1"
+    },
+    {
+      "id": "free-50252104605-1-short_transition_01",
+      "title": "Short Transition",
+      "context": "shortform",
+      "description": "Quick text reveal and shot transition cue",
+      "duration_seconds": 0.7,
+      "date_wib": "2026-12-18",
+      "url": "library/audio/2026-12-18/50252104605-1/short_transition_01.wav",
+      "sha256": "d67686b83e34663eadb77defab3c9908ad3422650e9b44ce774d0df1b7b002c5",
+      "tier": "FREE_DEMO",
+      "source_release": "sfx-50252104605-1"
+    },
+    {
+      "id": "free-50252104605-1-game_reward_01",
+      "title": "Game Reward",
+      "context": "gaming",
+      "description": "Arcade-style reward confirmation, layered tones",
+      "duration_seconds": 1.1,
+      "date_wib": "2026-12-18",
+      "url": "library/audio/2026-12-18/50252104605-1/game_reward_01.wav",
+      "sha256": "635636410dc891b2e6c265d63ed85ba61c44d3ca688c837746b9afd65103a4d9",
+      "tier": "FREE_DEMO",
+      "source_release": "sfx-50252104605-1"
+    },
     {
       "id": "free-50008049408-1-comedy_fail_01",
       "title": "Comedy Fail",
