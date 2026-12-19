@@ -1,7 +1,43 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T11:30:46+00:00",
+  "updated_at": "2026-12-19T10:55:15+00:00",
   "sounds": [
+    {
+      "id": "free-50460799897-1-drama_heartbeat_01",
+      "title": "Drama Heartbeat",
+      "context": "audio_drama",
+      "description": "Stylized heartbeat pulse to signal apprehension",
+      "duration_seconds": 1.8,
+      "date_wib": "2026-12-19",
+      "url": "library/audio/2026-12-19/50460799897-1/drama_heartbeat_01.wav",
+      "sha256": "c75868a022c4ae90f281d292ec21d9e2c448565993457bb6de68df8244220d20",
+      "tier": "FREE_DEMO",
+      "source_release": "sfx-50460799897-1"
+    },
+    {
+      "id": "free-50460799897-1-ad_shimmer_01",
+      "title": "Ad Shimmer",
+      "context": "commercial",
+      "description": "Sparkly brand logo sparkle accent",
+      "duration_seconds": 1.4,
+      "date_wib": "2026-12-19",
+      "url": "library/audio/2026-12-19/50460799897-1/ad_shimmer_01.wav",
+      "sha256": "33798396a89026cd171f605c0ccea8d8a48d2491a19376071d6ff06c85fdd607",
+      "tier": "FREE_DEMO",
+      "source_release": "sfx-50460799897-1"
+    },
+    {
+      "id": "free-50460799897-1-horror_stinger_01",
+      "title": "Horror Stinger",
+      "context": "cinematic",
+      "description": "Dissonant synthetic jolt for genre fiction",
+      "duration_seconds": 1.35,
+      "date_wib": "2026-12-19",
+      "url": "library/audio/2026-12-19/50460799897-1/horror_stinger_01.wav",
+      "sha256": "c8f8f570182f7e66307f0204ddd3ebd9f4c3e7c8139cc1e1609ee17ae1c7f45f",
+      "tier": "FREE_DEMO",
+      "source_release": "sfx-50460799897-1"
+    },
     {
       "id": "free-50252104605-1-drama_mystery_drone_01",
       "title": "Drama Mystery Drone",
