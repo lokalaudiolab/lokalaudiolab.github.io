@@ -1,7 +1,43 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T10:59:23+00:00",
+  "updated_at": "2026-12-21T13:23:22+00:00",
   "sounds": [
+    {
+      "id": "free-50761913766-1-ad_shimmer_01",
+      "title": "Ad Shimmer",
+      "context": "commercial",
+      "description": "Sparkly brand logo sparkle accent",
+      "duration_seconds": 1.4,
+      "date_wib": "2026-12-21",
+      "url": "library/audio/2026-12-21/50761913766-1/ad_shimmer_01.wav",
+      "sha256": "a18da20d0c9587d589fc4837bd6d56a71491ae42ff1e2e6db170872e12a149e2",
+      "tier": "FREE_DEMO",
+      "source_release": "sfx-50761913766-1"
+    },
+    {
+      "id": "free-50761913766-1-comedy_fail_01",
+      "title": "Comedy Fail",
+      "context": "comedy",
+      "description": "Descending synth joke/fail response",
+      "duration_seconds": 1.15,
+      "date_wib": "2026-12-21",
+      "url": "library/audio/2026-12-21/50761913766-1/comedy_fail_01.wav",
+      "sha256": "907cd946c22da4f49ea0f11897e1e5b95cd5d47797a7d7fc1ab2a67e6f3a6eda",
+      "tier": "FREE_DEMO",
+      "source_release": "sfx-50761913766-1"
+    },
+    {
+      "id": "free-50761913766-1-horror_stinger_01",
+      "title": "Horror Stinger",
+      "context": "cinematic",
+      "description": "Dissonant synthetic jolt for genre fiction",
+      "duration_seconds": 1.35,
+      "date_wib": "2026-12-21",
+      "url": "library/audio/2026-12-21/50761913766-1/horror_stinger_01.wav",
+      "sha256": "a135454e8a58d0841208404fd0ab2215ab10ac52487226deb9740d528e7a787a",
+      "tier": "FREE_DEMO",
+      "source_release": "sfx-50761913766-1"
+    },
     {
       "id": "free-50598212191-1-game_reward_01",
       "title": "Game Reward",
