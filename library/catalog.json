@@ -1,7 +1,43 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T13:23:22+00:00",
+  "updated_at": "2026-12-22T12:53:23+00:00",
   "sounds": [
+    {
+      "id": "free-51012876448-1-drama_heartbeat_01",
+      "title": "Drama Heartbeat",
+      "context": "audio_drama",
+      "description": "Stylized heartbeat pulse to signal apprehension",
+      "duration_seconds": 1.8,
+      "date_wib": "2026-12-22",
+      "url": "library/audio/2026-12-22/51012876448-1/drama_heartbeat_01.wav",
+      "sha256": "6a4ab5c68339019210d060627f81aaabc46e689a6d2cb36e478c5a4eda6f5d19",
+      "tier": "FREE_DEMO",
+      "source_release": "sfx-51012876448-1"
+    },
+    {
+      "id": "free-51012876448-1-cinematic_hit_01",
+      "title": "Cinematic Hit",
+      "context": "cinematic",
+      "description": "Low-end cinematic strike for cuts and trailer accents",
+      "duration_seconds": 1.2,
+      "date_wib": "2026-12-22",
+      "url": "library/audio/2026-12-22/51012876448-1/cinematic_hit_01.wav",
+      "sha256": "f7c680677f86cb788079bacce023564213b3075a65e4fe3570c6c732660a8a3e",
+      "tier": "FREE_DEMO",
+      "source_release": "sfx-51012876448-1"
+    },
+    {
+      "id": "free-51012876448-1-short_transition_01",
+      "title": "Short Transition",
+      "context": "shortform",
+      "description": "Quick text reveal and shot transition cue",
+      "duration_seconds": 0.7,
+      "date_wib": "2026-12-22",
+      "url": "library/audio/2026-12-22/51012876448-1/short_transition_01.wav",
+      "sha256": "8f5db8f33d09ed4c7a9518bd24b8ebe4767ef24a3d56b4b1f5537d973dec7cee",
+      "tier": "FREE_DEMO",
+      "source_release": "sfx-51012876448-1"
+    },
     {
       "id": "free-50761913766-1-ad_shimmer_01",
       "title": "Ad Shimmer",
