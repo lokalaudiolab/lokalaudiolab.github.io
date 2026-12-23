@@ -1,7 +1,43 @@
 {
   "version": 1,
-  "updated_at": "2026-12-22T12:53:23+00:00",
+  "updated_at": "2026-12-23T12:33:05+00:00",
   "sounds": [
+    {
+      "id": "free-51287741530-1-short_glitch_cut_01",
+      "title": "Short Glitch Cut",
+      "context": "shortform",
+      "description": "Digital glitch snap for glitch cut editing",
+      "duration_seconds": 0.5,
+      "date_wib": "2026-12-23",
+      "url": "library/audio/2026-12-23/51287741530-1/short_glitch_cut_01.wav",
+      "sha256": "7e46ad6270e7d3d60390f4d6a9ad43fbaf1e3e95547081dc26be48c63b83fc49",
+      "tier": "FREE_DEMO",
+      "source_release": "sfx-51287741530-1"
+    },
+    {
+      "id": "free-51287741530-1-horror_stinger_01",
+      "title": "Horror Stinger",
+      "context": "cinematic",
+      "description": "Dissonant synthetic jolt for genre fiction",
+      "duration_seconds": 1.35,
+      "date_wib": "2026-12-23",
+      "url": "library/audio/2026-12-23/51287741530-1/horror_stinger_01.wav",
+      "sha256": "57125644ae7d129ebdf06173109f5aabe37a7478fa2e3e9bd59b0bbe3157db25",
+      "tier": "FREE_DEMO",
+      "source_release": "sfx-51287741530-1"
+    },
+    {
+      "id": "free-51287741530-1-comedy_fail_01",
+      "title": "Comedy Fail",
+      "context": "comedy",
+      "description": "Descending synth joke/fail response",
+      "duration_seconds": 1.15,
+      "date_wib": "2026-12-23",
+      "url": "library/audio/2026-12-23/51287741530-1/comedy_fail_01.wav",
+      "sha256": "26f98346f18b608b873f07aa8a29fea218930bfeef6e68cdf44a5e7f17f9cd32",
+      "tier": "FREE_DEMO",
+      "source_release": "sfx-51287741530-1"
+    },
     {
       "id": "free-51012876448-1-drama_heartbeat_01",
       "title": "Drama Heartbeat",
