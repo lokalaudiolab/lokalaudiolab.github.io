@@ -1,7 +1,43 @@
 {
   "version": 1,
-  "updated_at": "2026-12-24T12:41:41+00:00",
+  "updated_at": "2026-12-25T12:28:30+00:00",
   "sounds": [
+    {
+      "id": "free-51757841468-1-drama_heartbeat_01",
+      "title": "Drama Heartbeat",
+      "context": "audio_drama",
+      "description": "Stylized heartbeat pulse to signal apprehension",
+      "duration_seconds": 1.8,
+      "date_wib": "2026-12-25",
+      "url": "library/audio/2026-12-25/51757841468-1/drama_heartbeat_01.wav",
+      "sha256": "79f632b1cd47128c9d4c2520cd872b87eab03b4b4544d8f62b8d0825a31931e0",
+      "tier": "FREE_DEMO",
+      "source_release": "sfx-51757841468-1"
+    },
+    {
+      "id": "free-51757841468-1-short_glitch_cut_01",
+      "title": "Short Glitch Cut",
+      "context": "shortform",
+      "description": "Digital glitch snap for glitch cut editing",
+      "duration_seconds": 0.5,
+      "date_wib": "2026-12-25",
+      "url": "library/audio/2026-12-25/51757841468-1/short_glitch_cut_01.wav",
+      "sha256": "cacd0c7ca74982b1019fb481fe557099399a4583617bb007399e99557b53da5c",
+      "tier": "FREE_DEMO",
+      "source_release": "sfx-51757841468-1"
+    },
+    {
+      "id": "free-51757841468-1-comedy_fail_01",
+      "title": "Comedy Fail",
+      "context": "comedy",
+      "description": "Descending synth joke/fail response",
+      "duration_seconds": 1.15,
+      "date_wib": "2026-12-25",
+      "url": "library/audio/2026-12-25/51757841468-1/comedy_fail_01.wav",
+      "sha256": "5626e989023ab4ba0ea51d322b8d95435efb9d6b8ace2404631f870833c4405d",
+      "tier": "FREE_DEMO",
+      "source_release": "sfx-51757841468-1"
+    },
     {
       "id": "free-51546412988-1-cinematic_hit_01",
       "title": "Cinematic Hit",
