@@ -1,7 +1,43 @@
 {
   "version": 1,
-  "updated_at": "2026-12-25T12:28:30+00:00",
+  "updated_at": "2026-12-26T11:49:52+00:00",
   "sounds": [
+    {
+      "id": "free-51921545302-1-drama_mystery_drone_01",
+      "title": "Drama Mystery Drone",
+      "context": "audio_drama",
+      "description": "Low atmospheric suspense texture, synthetic not location Foley",
+      "duration_seconds": 2.5,
+      "date_wib": "2026-12-26",
+      "url": "library/audio/2026-12-26/51921545302-1/drama_mystery_drone_01.wav",
+      "sha256": "f76f4e69b50ba1d9c9a5b56b2de56f07c952987f2b3e4ffed0186335dcf2b27b",
+      "tier": "FREE_DEMO",
+      "source_release": "sfx-51921545302-1"
+    },
+    {
+      "id": "free-51921545302-1-short_transition_01",
+      "title": "Short Transition",
+      "context": "shortform",
+      "description": "Quick text reveal and shot transition cue",
+      "duration_seconds": 0.7,
+      "date_wib": "2026-12-26",
+      "url": "library/audio/2026-12-26/51921545302-1/short_transition_01.wav",
+      "sha256": "942c5064bbf439c59383354aee713a4d7d5804e2658ce68d4da03ed988acdd0f",
+      "tier": "FREE_DEMO",
+      "source_release": "sfx-51921545302-1"
+    },
+    {
+      "id": "free-51921545302-1-ad_shimmer_01",
+      "title": "Ad Shimmer",
+      "context": "commercial",
+      "description": "Sparkly brand logo sparkle accent",
+      "duration_seconds": 1.4,
+      "date_wib": "2026-12-26",
+      "url": "library/audio/2026-12-26/51921545302-1/ad_shimmer_01.wav",
+      "sha256": "323358069ae950ceafdc339f4ce9fb5170f928339637ab92becf5a6303408698",
+      "tier": "FREE_DEMO",
+      "source_release": "sfx-51921545302-1"
+    },
     {
       "id": "free-51757841468-1-drama_heartbeat_01",
       "title": "Drama Heartbeat",
