@@ -1,7 +1,43 @@
 {
   "version": 1,
-  "updated_at": "2026-12-26T11:49:52+00:00",
+  "updated_at": "2026-12-27T11:56:57+00:00",
   "sounds": [
+    {
+      "id": "free-52081690087-1-horror_stinger_01",
+      "title": "Horror Stinger",
+      "context": "cinematic",
+      "description": "Dissonant synthetic jolt for genre fiction",
+      "duration_seconds": 1.35,
+      "date_wib": "2026-12-27",
+      "url": "library/audio/2026-12-27/52081690087-1/horror_stinger_01.wav",
+      "sha256": "b493a49649b70fc088f8609b7240d24ee4da395ff3117cee668962cd8ee05332",
+      "tier": "FREE_DEMO",
+      "source_release": "sfx-52081690087-1"
+    },
+    {
+      "id": "free-52081690087-1-ad_shimmer_01",
+      "title": "Ad Shimmer",
+      "context": "commercial",
+      "description": "Sparkly brand logo sparkle accent",
+      "duration_seconds": 1.4,
+      "date_wib": "2026-12-27",
+      "url": "library/audio/2026-12-27/52081690087-1/ad_shimmer_01.wav",
+      "sha256": "9a8f63d654fafe646670477202215405e952064baf12b0a1c5b4b2c30efa2824",
+      "tier": "FREE_DEMO",
+      "source_release": "sfx-52081690087-1"
+    },
+    {
+      "id": "free-52081690087-1-drama_radio_tune_01",
+      "title": "Drama Radio Tune",
+      "context": "audio_drama",
+      "description": "Stylized radio dial/noise cue for audio drama",
+      "duration_seconds": 1.4,
+      "date_wib": "2026-12-27",
+      "url": "library/audio/2026-12-27/52081690087-1/drama_radio_tune_01.wav",
+      "sha256": "a77024a1dbee01fcda7b644243fdad3cd1a1f1de46a8b70ba2ee452a82f49624",
+      "tier": "FREE_DEMO",
+      "source_release": "sfx-52081690087-1"
+    },
     {
       "id": "free-51921545302-1-drama_mystery_drone_01",
       "title": "Drama Mystery Drone",
