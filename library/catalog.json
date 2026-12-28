@@ -1,7 +1,43 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T11:56:57+00:00",
+  "updated_at": "2026-12-28T14:41:02+00:00",
   "sounds": [
+    {
+      "id": "free-52267147870-1-short_tension_tick_01",
+      "title": "Short Tension Tick",
+      "context": "shortform",
+      "description": "Dry tick to pace short-form tension or countdown",
+      "duration_seconds": 0.5,
+      "date_wib": "2026-12-28",
+      "url": "library/audio/2026-12-28/52267147870-1/short_tension_tick_01.wav",
+      "sha256": "c7e84c30ee34ff277316952015fc09f9121c7dcadc29fbfc048d1b3abbf386e3",
+      "tier": "FREE_DEMO",
+      "source_release": "sfx-52267147870-1"
+    },
+    {
+      "id": "free-52267147870-1-drama_mystery_drone_01",
+      "title": "Drama Mystery Drone",
+      "context": "audio_drama",
+      "description": "Low atmospheric suspense texture, synthetic not location Foley",
+      "duration_seconds": 2.5,
+      "date_wib": "2026-12-28",
+      "url": "library/audio/2026-12-28/52267147870-1/drama_mystery_drone_01.wav",
+      "sha256": "fcd7a3ed0fd190dd86d838ed6f7e29cbf6314742899484feb6bb404a5bcad02e",
+      "tier": "FREE_DEMO",
+      "source_release": "sfx-52267147870-1"
+    },
+    {
+      "id": "free-52267147870-1-short_transition_01",
+      "title": "Short Transition",
+      "context": "shortform",
+      "description": "Quick text reveal and shot transition cue",
+      "duration_seconds": 0.7,
+      "date_wib": "2026-12-28",
+      "url": "library/audio/2026-12-28/52267147870-1/short_transition_01.wav",
+      "sha256": "0c6f16ef8427df585218fc209507ddce0c1d0e53a118842185a802abe342ed54",
+      "tier": "FREE_DEMO",
+      "source_release": "sfx-52267147870-1"
+    },
     {
       "id": "free-52081690087-1-horror_stinger_01",
       "title": "Horror Stinger",
