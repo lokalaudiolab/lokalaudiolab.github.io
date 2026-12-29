@@ -1,7 +1,43 @@
 {
   "version": 1,
-  "updated_at": "2026-12-28T14:41:02+00:00",
+  "updated_at": "2026-12-29T13:48:37+00:00",
   "sounds": [
+    {
+      "id": "free-52489613792-1-horror_stinger_01",
+      "title": "Horror Stinger",
+      "context": "cinematic",
+      "description": "Dissonant synthetic jolt for genre fiction",
+      "duration_seconds": 1.35,
+      "date_wib": "2026-12-29",
+      "url": "library/audio/2026-12-29/52489613792-1/horror_stinger_01.wav",
+      "sha256": "212a9c5bcf32d1f282cd755be87e9c152230b86bf31068afe235861a75705ba4",
+      "tier": "FREE_DEMO",
+      "source_release": "sfx-52489613792-1"
+    },
+    {
+      "id": "free-52489613792-1-short_glitch_cut_01",
+      "title": "Short Glitch Cut",
+      "context": "shortform",
+      "description": "Digital glitch snap for glitch cut editing",
+      "duration_seconds": 0.5,
+      "date_wib": "2026-12-29",
+      "url": "library/audio/2026-12-29/52489613792-1/short_glitch_cut_01.wav",
+      "sha256": "e073ada9a2863e4aae18b75b14e69a10afe473adcd96c611a4bb511f0169b434",
+      "tier": "FREE_DEMO",
+      "source_release": "sfx-52489613792-1"
+    },
+    {
+      "id": "free-52489613792-1-comedy_bonk_01",
+      "title": "Comedy Bonk",
+      "context": "comedy",
+      "description": "Cartoon bonk for slapstick reactions",
+      "duration_seconds": 0.42,
+      "date_wib": "2026-12-29",
+      "url": "library/audio/2026-12-29/52489613792-1/comedy_bonk_01.wav",
+      "sha256": "9edaf50cce70c79b2e1df5d3862a73fdf8a57baa42d053f0cab1d04d427ef8c5",
+      "tier": "FREE_DEMO",
+      "source_release": "sfx-52489613792-1"
+    },
     {
       "id": "free-52267147870-1-short_tension_tick_01",
       "title": "Short Tension Tick",
