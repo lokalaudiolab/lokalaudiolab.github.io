@@ -1,7 +1,43 @@
 {
   "version": 1,
-  "updated_at": "2026-12-30T13:00:09+00:00",
+  "updated_at": "2026-12-31T13:20:49+00:00",
   "sounds": [
+    {
+      "id": "free-52936775547-1-cinematic_hit_01",
+      "title": "Cinematic Hit",
+      "context": "cinematic",
+      "description": "Low-end cinematic strike for cuts and trailer accents",
+      "duration_seconds": 1.2,
+      "date_wib": "2026-12-31",
+      "url": "library/audio/2026-12-31/52936775547-1/cinematic_hit_01.wav",
+      "sha256": "aa58e3e0de56401cb32e029d36ad3aec8f5c4383caf6681ed82a9072fcced9d0",
+      "tier": "FREE_DEMO",
+      "source_release": "sfx-52936775547-1"
+    },
+    {
+      "id": "free-52936775547-1-comedy_fail_01",
+      "title": "Comedy Fail",
+      "context": "comedy",
+      "description": "Descending synth joke/fail response",
+      "duration_seconds": 1.15,
+      "date_wib": "2026-12-31",
+      "url": "library/audio/2026-12-31/52936775547-1/comedy_fail_01.wav",
+      "sha256": "fd96d1d3818aa3b7d582093e8852029b88e02d30fcc3df919837cb5f35064508",
+      "tier": "FREE_DEMO",
+      "source_release": "sfx-52936775547-1"
+    },
+    {
+      "id": "free-52936775547-1-short_glitch_cut_01",
+      "title": "Short Glitch Cut",
+      "context": "shortform",
+      "description": "Digital glitch snap for glitch cut editing",
+      "duration_seconds": 0.5,
+      "date_wib": "2026-12-31",
+      "url": "library/audio/2026-12-31/52936775547-1/short_glitch_cut_01.wav",
+      "sha256": "45fddfe2b62f0f0506b537675b7675892e1cf2619e5dc6252685cb6b360b8a1b",
+      "tier": "FREE_DEMO",
+      "source_release": "sfx-52936775547-1"
+    },
     {
       "id": "free-52718092204-1-drama_mystery_drone_01",
       "title": "Drama Mystery Drone",
