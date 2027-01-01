@@ -1,7 +1,43 @@
 {
   "version": 1,
-  "updated_at": "2026-12-31T13:20:49+00:00",
+  "updated_at": "2027-01-01T13:51:30+00:00",
   "sounds": [
+    {
+      "id": "free-53119581405-1-short_transition_01",
+      "title": "Short Transition",
+      "context": "shortform",
+      "description": "Quick text reveal and shot transition cue",
+      "duration_seconds": 0.7,
+      "date_wib": "2027-01-01",
+      "url": "library/audio/2027-01-01/53119581405-1/short_transition_01.wav",
+      "sha256": "8a382ff4a8330dcbfb878e5c6eb52336966e492c94d89bdd78e078ed1f18443d",
+      "tier": "FREE_DEMO",
+      "source_release": "sfx-53119581405-1"
+    },
+    {
+      "id": "free-53119581405-1-drama_heartbeat_01",
+      "title": "Drama Heartbeat",
+      "context": "audio_drama",
+      "description": "Stylized heartbeat pulse to signal apprehension",
+      "duration_seconds": 1.8,
+      "date_wib": "2027-01-01",
+      "url": "library/audio/2027-01-01/53119581405-1/drama_heartbeat_01.wav",
+      "sha256": "a32d31f022a00fb414e8ad47a6cd66ea1dba02fb1823f5db75b4cf8b155789f6",
+      "tier": "FREE_DEMO",
+      "source_release": "sfx-53119581405-1"
+    },
+    {
+      "id": "free-53119581405-1-short_tension_tick_01",
+      "title": "Short Tension Tick",
+      "context": "shortform",
+      "description": "Dry tick to pace short-form tension or countdown",
+      "duration_seconds": 0.5,
+      "date_wib": "2027-01-01",
+      "url": "library/audio/2027-01-01/53119581405-1/short_tension_tick_01.wav",
+      "sha256": "0961e11331eef63d1993b882de54a4ef9174017082ead5c8b94ccd20c2a86c0e",
+      "tier": "FREE_DEMO",
+      "source_release": "sfx-53119581405-1"
+    },
     {
       "id": "free-52936775547-1-cinematic_hit_01",
       "title": "Cinematic Hit",
